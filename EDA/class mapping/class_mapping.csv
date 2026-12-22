@@ -1,0 +1,39 @@
+ul_index,ul_class,pw_class,match,score,many_to_one,pw_images,ul_images
+0,Apple___Apple_scab,apple scab,exact,1.0,False,258.0,2520
+1,Apple___Black_rot,apple black rot,exact,1.0,False,83.0,2484
+2,Apple___Cedar_apple_rust,apple rust,alias,1.0,False,139.0,2200
+3,Apple___healthy,,none (healthy),0.0,False,,2502
+4,Blueberry___healthy,,none (healthy),0.0,False,,2270
+5,Cherry_(including_sour)___Powdery_mildew,cherry powdery mildew,exact,1.0,False,33.0,2104
+6,Cherry_(including_sour)___healthy,,none (healthy),0.0,False,,2282
+7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,corn gray leaf spot,alias,1.0,False,107.0,2052
+8,Corn_(maize)___Common_rust_,corn rust,alias,1.0,False,177.0,2384
+9,Corn_(maize)___Northern_Leaf_Blight,corn northern leaf blight,exact,1.0,False,130.0,2385
+10,Corn_(maize)___healthy,,none (healthy),0.0,False,,2324
+11,Grape___Black_rot,grape black rot,exact,1.0,False,122.0,2360
+12,Grape___Esca_(Black_Measles),,none,0.0,False,,2400
+13,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),grape leaf spot,fuzzy,0.88,False,91.0,2152
+14,Grape___healthy,,none (healthy),0.0,False,,2115
+15,Orange___Haunglongbing_(Citrus_greening),citrus greening disease,alias,1.0,False,133.0,2513
+16,Peach___Bacterial_spot,,none,0.0,False,,2297
+17,Peach___healthy,,none (healthy),0.0,False,,2160
+18,"Pepper,_bell___Bacterial_spot",bell pepper bacterial spot,exact,1.0,False,76.0,2391
+19,"Pepper,_bell___healthy",,none (healthy),0.0,False,,2485
+20,Potato___Early_blight,potato early blight,exact,1.0,False,126.0,2424
+21,Potato___Late_blight,potato late blight,exact,1.0,False,117.0,2424
+22,Potato___healthy,,none (healthy),0.0,False,,2280
+23,Raspberry___healthy,,none (healthy),0.0,False,,2226
+24,Soybean___healthy,,none (healthy),0.0,False,,2527
+25,Squash___Powdery_mildew,squash powdery mildew,exact,1.0,False,182.0,2170
+26,Strawberry___Leaf_scorch,strawberry leaf scorch,exact,1.0,False,39.0,2218
+27,Strawberry___healthy,,none (healthy),0.0,False,,2280
+28,Tomato___Bacterial_spot,tomato bacterial leaf spot,fuzzy,0.89,False,110.0,2127
+29,Tomato___Early_blight,tomato early blight,exact,1.0,False,187.0,2400
+30,Tomato___Late_blight,tomato late blight,exact,1.0,False,163.0,2306
+31,Tomato___Leaf_Mold,tomato leaf mold,exact,1.0,False,156.0,2352
+32,Tomato___Septoria_leaf_spot,tomato septoria leaf spot,exact,1.0,False,130.0,2181
+33,Tomato___Spider_mites Two-spotted_spider_mite,,none,0.0,False,,2176
+34,Tomato___Target_Spot,,none,0.0,False,,2284
+35,Tomato___Tomato_Yellow_Leaf_Curl_Virus,tomato yellow leaf curl virus,exact,1.0,False,93.0,2451
+36,Tomato___Tomato_mosaic_virus,tomato mosaic virus,exact,1.0,False,63.0,2238
+37,Tomato___healthy,,none (healthy),0.0,False,,2403
