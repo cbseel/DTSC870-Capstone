@@ -1,0 +1,7 @@
+Rank,Model,Trained on,Input size,20-way macro F1 (%),95% macro F1 CI,20-way accuracy (%),95% accuracy CI,Open accuracy (%),Open classes,Inference (ms/image),Device
+1,EfficientNetB0 (PlantWild),PlantWild,256x256,71.135,66.9% to 74.8%,72.846,68.7% to 77.3%,59.791,115,169.131,CPU
+2,MobileNetV2 (PlantWild),PlantWild,160x160,61.890,56.5% to 66.6%,64.752,60.1% to 69.5%,47.781,115,54.370,CPU
+3,CNN from scratch (PlantWild),PlantWild,256x256,34.391,29.1% to 39.0%,37.859,33.2% to 43.1%,17.493,115,54.346,CPU
+4,EfficientNetB0 (Ultralytics),Ultralytics,256x256,27.258,22.5% to 31.5%,27.676,23.2% to 32.4%,26.110,38,372.629,CPU
+5,MobileNetV2 (Ultralytics),Ultralytics,160x160,18.890,14.8% to 22.2%,21.149,17.2% to 25.6%,18.277,38,45.227,CPU
+6,CNN from scratch (Ultralytics),Ultralytics,256x256,9.602,6.7% to 12.4%,11.227,8.1% to 14.6%,9.922,38,54.919,CPU
